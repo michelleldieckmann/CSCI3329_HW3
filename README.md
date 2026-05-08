@@ -12,7 +12,7 @@ Classes: 2 (Malignant and Benign)
 2. PREPROCESSING
 
 Used the StandardScaler
-Target with binary labels (M=1, B=0)
+Target variable: Diagnosis (Malignant = 1, Benign = 0)
 
 3. PART 2. 
 
