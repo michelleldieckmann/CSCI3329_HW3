@@ -17,7 +17,6 @@ Target with binary labels (M=1, B=0)
 3. PART 2. 
 
 Algorithm       Mean Accuracy       STD
-
 Linear Classifier   0.9646          0.0249
 Logistic Regression 0.9782          0.0198
 KNN                 0.9680          0.0237
@@ -41,7 +40,14 @@ Neural Network             0.9789            0.0089
 Discussion:
 Feature selection improved most models and also reduced the variables. The one that improved the most was Gaussian NB, this shows that removing irrelevant feautes helps with the its independence assumption. Meanwhule Neural Network had the best accuracy after feature selection.
 
-5. REPRODUCIBILITY
+5. COMPARISON BETWEEN THE TWO [PART 2 VS PART 3]
+Gaussian NB had the biggest impovement due to removing correlated features such as perimeter and area.
+Neural Network also had a slight improvement, this is due to having fewer features which converged more reliably.
+Logistic Regression on the other hand, had a slight decrese, this is because LR handles redundant features well through regularization, so removing features slightly reduced available information.
+KNN also improved due to reducing from 30 to 5 features.
+Linear Classifier had minimal change.
+
+6. REPRODUCIBILITY
 Python version: 3.14
 Libraries: scikit-learn, pandas, numpy
 random_state = 42 used for all models
